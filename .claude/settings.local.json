@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ipconfig)",
+      "Bash(netsh advfirewall *)",
+      "Bash(git clone *)",
+      "WebFetch(domain:github.com)",
+      "Bash(reg query *)",
+      "Bash(curl -I https://github.com --proxy http://127.0.0.1:10793 --connect-timeout 10)"
+    ]
+  }
+}
